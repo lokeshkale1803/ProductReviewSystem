@@ -1,8 +1,9 @@
 /**
  * Product & Health Controllers
+ * Handles HTTP requests, delegates to ProductService, and formats responses.
  */
 
-const productModel = require('../models/productModel');
+const productService = require('../services/productService');
 
 /**
  * Health check handler
@@ -25,7 +26,7 @@ function getHealth(req, res) {
  */
 function getCategories(req, res) {
   try {
-    const categories = productModel.getCategories();
+    const categories = productService.getCategories();
     res.status(200).json({
       success: true,
       count: categories.length,
@@ -40,39 +41,35 @@ function getCategories(req, res) {
 }
 
 /**
- * Get products (with optional filtering by category, search keyword, and featured flag)
+ * Get products (supports category, search, featured, page, limit, sort)
  * GET /api/products
  */
-function getProducts(req, res) {
+async function getProducts(req, res) {
   try {
-    const { category, search, featured } = req.query;
+    const { category, search, featured, page, limit, sort } = req.query;
 
-    let products = productModel.getAllProducts();
-
-    if (category) {
-      products = productModel.getProductsByCategory(category);
-    }
-
-    if (search) {
-      const q = String(search).toLowerCase().trim();
-      products = products.filter((p) => {
-        const matchTitle = p.title && p.title.toLowerCase().includes(q);
-        const matchBrand = p.brand && p.brand.toLowerCase().includes(q);
-        const matchDesc = p.description && p.description.toLowerCase().includes(q);
-        return matchTitle || matchBrand || matchDesc;
-      });
-    }
-
-    if (featured === 'true' || featured === '1') {
-      products = products.filter((p) => p.featured === true);
-    }
-
-    res.status(200).json({
-      success: true,
-      count: products.length,
-      data: products
+    const result = await productService.getProducts({
+      category,
+      search,
+      featured,
+      page,
+      limit,
+      sort
     });
+
+    const response = {
+      success: true,
+      count: result.products.length,
+      data: result.products
+    };
+
+    if (result.pagination) {
+      response.pagination = result.pagination;
+    }
+
+    res.status(200).json(response);
   } catch (err) {
+    console.error('[ProductController Error]:', err);
     res.status(500).json({
       success: false,
       error: 'Failed to retrieve products'
@@ -84,10 +81,10 @@ function getProducts(req, res) {
  * Get single product by ID
  * GET /api/products/:id
  */
-function getProductById(req, res) {
+async function getProductById(req, res) {
   try {
     const { id } = req.params;
-    const product = productModel.getProductById(id);
+    const product = await productService.getProductById(id);
 
     if (!product) {
       return res.status(404).json({
@@ -101,9 +98,39 @@ function getProductById(req, res) {
       data: product
     });
   } catch (err) {
+    console.error('[ProductController Error]:', err);
     res.status(500).json({
       success: false,
       error: 'Failed to retrieve product details'
+    });
+  }
+}
+
+/**
+ * Get marketplace comparison offers for a product
+ * GET /api/products/:id/offers
+ */
+async function getProductOffers(req, res) {
+  try {
+    const { id } = req.params;
+    const offersData = await productService.getProductOffers(id);
+
+    if (!offersData) {
+      return res.status(404).json({
+        success: false,
+        error: `Product with ID '${id}' not found`
+      });
+    }
+
+    res.status(200).json({
+      success: true,
+      data: offersData
+    });
+  } catch (err) {
+    console.error('[ProductController Error]:', err);
+    res.status(500).json({
+      success: false,
+      error: 'Failed to retrieve product offers'
     });
   }
 }
@@ -112,5 +139,6 @@ module.exports = {
   getHealth,
   getCategories,
   getProducts,
-  getProductById
+  getProductById,
+  getProductOffers
 };
