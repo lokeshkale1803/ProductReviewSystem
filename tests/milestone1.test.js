@@ -219,11 +219,15 @@ async function runTests() {
   console.log('====================================================');
 
   if (failed > 0) {
-    process.exit(1);
+    throw new Error(`${failed} tests failed in Milestone 1 suite`);
   }
 }
 
-runTests().catch((err) => {
-  console.error('Fatal test error:', err);
-  process.exit(1);
-});
+if (require.main === module) {
+  runTests().catch((err) => {
+    console.error('Fatal test error in Milestone 1:', err);
+    process.exit(1);
+  });
+}
+
+module.exports = runTests;

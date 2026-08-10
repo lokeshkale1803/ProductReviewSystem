@@ -55,7 +55,7 @@ app.use(globalErrorHandler);
 // 5. Server Startup
 // ==========================================
 let server;
-if (process.env.NODE_ENV !== 'test') {
+if (require.main === module) {
   server = app.listen(PORT, () => {
     console.log('====================================================');
     console.log(`🚀 PRS Server running on: http://localhost:${PORT}`);
