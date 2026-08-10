@@ -1,0 +1,24 @@
+{
+  "name": "product-review-system",
+  "version": "1.0.0",
+  "description": "Product Review System (PRS) with dynamic multi-marketplace product comparison and reviews",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/runAllTests.js"
+  },
+  "keywords": [
+    "product-review",
+    "ecommerce",
+    "marketplace-comparison",
+    "prs"
+  ],
+  "author": "Vinayak & Lokesh Kale",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

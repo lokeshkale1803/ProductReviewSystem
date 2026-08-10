@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "men-1",
+    "title": "Favnic Man Slim Fit Cotton Shirt",
+    "brand": "Nike",
+    "category": "men",
+    "defaultPrice": 399,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.2,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "men/bluecheqs/bluecheq1.jpg",
+    "thumbnails": [
+      "men/bluecheqs/bluecheq1.jpg",
+      "men/bluecheqs/bluecheq2.jpg",
+      "men/bluecheqs/bluecheq3.jpg"
+    ],
+    "staticHtmlPage": "sproduct.html",
+    "description": "Prabhubhakti Men's Oversized Peacock Feather Printed Black Cotton T-Shirts | Latest Collection | Round Neck Drop Shoulder Half Sleeve Black Casual T-Shirt for Men",
+    "specifications": {
+      "materialComposition": "100% Cotton",
+      "pattern": "Cartoon / Check",
+      "fitType": "Slim Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Round Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 399,
+        "rating": 4.2,
+        "feedback": ["1. good quality", "2. awesome quality according to cost", "3. bad quality"],
+        "url": "https://shorturl.at/kBHL8"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 901,
+        "rating": 4.1,
+        "feedback": ["1. Nice fabric", "2. Perfect fit Get in Offer only.", "3. Slightly mid quality.."],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 500,
+        "rating": 3.6,
+        "feedback": ["1. Very nice", "2. Good products as per money", "3. Very good must buy"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-2",
+    "title": "MONTREZ Full Sleeve Men Denim Jacket",
+    "brand": "adidas",
+    "category": "men",
+    "defaultPrice": 629,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.3,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "men/blueshirt/blue1.jpg",
+    "thumbnails": [
+      "men/blueshirt/blue1.jpg",
+      "men/blueshirt/blue2.jpg",
+      "men/blueshirt/blue3.jpg"
+    ],
+    "staticHtmlPage": "sproduct2.html",
+    "description": "MONTREZ Full Sleeve Solid Men Denim Jacket with front flap pockets and classic button down styling.",
+    "specifications": {
+      "materialComposition": "100% Denim Cotton",
+      "pattern": "Solid Denim",
+      "fitType": "Regular Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Spread Collar",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 699,
+        "rating": 4.3,
+        "feedback": ["1. Quality of the Product is awesome", "2. Good durable denim", "3. Quality is very low"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 629,
+        "rating": 4.4,
+        "feedback": ["1. Good product", "2. For me it great love it", "3. Warm and fashionable"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 537,
+        "rating": 3.8,
+        "feedback": ["1. good quality as per to cost", "2. bad quality", "3. fine"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-3",
+    "title": "T.N.X Men's Cotton Hooded Neck Hoodies",
+    "brand": "TNX",
+    "category": "men",
+    "defaultPrice": 599,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.4,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "men/coat/coat1.jpg",
+    "thumbnails": [
+      "men/coat/coat1.jpg",
+      "men/coat/coat2.jpg",
+      "men/coat/coat3.jpg"
+    ],
+    "staticHtmlPage": "sproduct3.html",
+    "description": "T.N.X Premium Fleece Cotton Blend Hooded Sweatshirt with kangaroo pockets for autumn and winter.",
+    "specifications": {
+      "materialComposition": "80% Cotton 20% Polyester",
+      "pattern": "Solid Colorblock",
+      "fitType": "Regular Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Hooded Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 599,
+        "rating": 4.4,
+        "feedback": ["1. Soft and warm fabric", "2. Perfect stitching", "3. Slightly loose fit"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 649,
+        "rating": 4.2,
+        "feedback": ["1. Great fleece quality", "2. Vibrant color", "3. Average zipper"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 499,
+        "rating": 3.9,
+        "feedback": ["1. Value for money", "2. Good for daily wear", "3. Good hoodie"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-4",
+    "title": "Nike Sports Fleece Full Sleeve Winter Hoodie",
+    "brand": "Nike",
+    "category": "men",
+    "defaultPrice": 749,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.5,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "men/hoodie/hoodie1.webp",
+    "thumbnails": [
+      "men/hoodie/hoodie1.webp",
+      "men/hoodie/hoodie2.webp",
+      "men/hoodie/hoodie3.webp"
+    ],
+    "staticHtmlPage": "sproduct4.html",
+    "description": "Comfortable pullover sports hoodie designed with breathable fleece lining and ribbed cuffs.",
+    "specifications": {
+      "materialComposition": "100% Cotton Fleece",
+      "pattern": "Solid Athletic",
+      "fitType": "Athletic Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Hooded with Drawstring",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 749,
+        "rating": 4.5,
+        "feedback": ["1. Premium brand feel", "2. Very comfortable", "3. Excellent stitching"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 799,
+        "rating": 4.3,
+        "feedback": ["1. Genuine product", "2. Fit is true to size", "3. Fast delivery"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 699,
+        "rating": 4.0,
+        "feedback": ["1. Budget friendly buy", "2. Nice colors", "3. Decent warm layer"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-5",
+    "title": "Luxrio Kurta for Men Cotton Blend Long Solid Straight",
+    "brand": "Gucci",
+    "category": "men",
+    "defaultPrice": 499,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.1,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "men/jacketblue/jacketblue1.jpg",
+    "thumbnails": [
+      "men/jacketblue/jacketblue1.jpg",
+      "men/jacketblue/jacketblue2.jpg",
+      "men/jacketblue/jacketblue3.jpg"
+    ],
+    "staticHtmlPage": "sproduct5.html",
+    "description": "Ethnic festive wear kurta tailored in breathable cotton blend fabric with mandarin collar.",
+    "specifications": {
+      "materialComposition": "Cotton Blend",
+      "pattern": "Solid Straight",
+      "fitType": "Regular Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Mandarin Collar",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 499,
+        "rating": 4.1,
+        "feedback": ["1. Rich festive color", "2. Good traditional fit", "3. Fabric is light"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 549,
+        "rating": 4.0,
+        "feedback": ["1. Good stitching", "2. Fits well on festivals", "3. Color does not fade"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 429,
+        "rating": 3.7,
+        "feedback": ["1. Worth the price", "2. Simple and clean", "3. Slightly thin material"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-6",
+    "title": "Leriya Fashion Shirts for Men",
+    "brand": "Jordan",
+    "category": "men",
+    "defaultPrice": 389,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.0,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "men/kurta/kurta1.jpg",
+    "thumbnails": [
+      "men/kurta/kurta1.jpg",
+      "men/kurta/kurta2.jpg",
+      "men/kurta/kurta3.jpg"
+    ],
+    "staticHtmlPage": "sproduct6.html",
+    "description": "Printed resort style casual short-sleeve shirt ideal for summer beach outings and gatherings.",
+    "specifications": {
+      "materialComposition": "Rayon Cotton",
+      "pattern": "Printed Resort",
+      "fitType": "Relaxed Fit",
+      "sleeveType": "Half Sleeve",
+      "collarStyle": "Cuban Collar",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 389,
+        "rating": 4.0,
+        "feedback": ["1. Light airy material", "2. Great tropical print", "3. Good for summer"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 449,
+        "rating": 3.9,
+        "feedback": ["1. Stylish look", "2. Cool prints", "3. Wash gently"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 350,
+        "rating": 3.6,
+        "feedback": ["1. Very affordable", "2. Fits nicely", "3. Decent shirt"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-7",
+    "title": "Men Regular Fit Solid Spread Collar Casual Shirt",
+    "brand": "adidas",
+    "category": "men",
+    "defaultPrice": 499,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.3,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "men/printedblack/black1.jpg",
+    "thumbnails": [
+      "men/printedblack/black1.jpg",
+      "men/printedblack/black2.jpg",
+      "men/printedblack/black3.jpg"
+    ],
+    "staticHtmlPage": "sproduct7.html",
+    "description": "Smart casual solid shirt designed with curved hemline and durable button closures.",
+    "specifications": {
+      "materialComposition": "100% Cotton",
+      "pattern": "Solid Black",
+      "fitType": "Regular Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Spread Collar",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 499,
+        "rating": 4.3,
+        "feedback": ["1. Jet black deep shade", "2. Nice button quality", "3. Soft cotton"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 529,
+        "rating": 4.1,
+        "feedback": ["1. Perfect office wear", "2. Good stitching", "3. Comfortable"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 449,
+        "rating": 3.8,
+        "feedback": ["1. Good product", "2. Nice fabric", "3. Decent fit"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-8",
+    "title": "Bullmer Black Trendy Front and Back Printed Oversized T-Shirt",
+    "brand": "adidas",
+    "category": "men",
+    "defaultPrice": 399,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.4,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "men/whitehoodie/white1.jpg",
+    "thumbnails": [
+      "men/whitehoodie/white1.jpg",
+      "men/whitehoodie/white2.jpg",
+      "men/whitehoodie/white3.jpg"
+    ],
+    "staticHtmlPage": "sproduct8.html",
+    "description": "Streetwear oversized graphic tee with high density front and back typography prints.",
+    "specifications": {
+      "materialComposition": "100% Combed Cotton",
+      "pattern": "Graphic Typography",
+      "fitType": "Oversized Fit",
+      "sleeveType": "Drop Shoulder Half Sleeve",
+      "collarStyle": "Ribbed Crew Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 399,
+        "rating": 4.4,
+        "feedback": ["1. Trending drop shoulder look", "2. Very heavy GSM cotton", "3. Love the back print"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 449,
+        "rating": 4.2,
+        "feedback": ["1. Looks cool with jeans", "2. High quality print", "3. Fit is properly baggy"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 360,
+        "rating": 3.9,
+        "feedback": ["1. Best value tee", "2. Soft material", "3. Satisfied with purchase"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-9",
+    "title": "Men Solid Round Neck Cotton Blend Maroon T-Shirt",
+    "brand": "adidas",
+    "category": "men",
+    "defaultPrice": 299,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.1,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "men/yellowt/yellow1.jpg",
+    "thumbnails": [
+      "men/yellowt/yellow1.jpg",
+      "men/yellowt/yellow2.jpg",
+      "men/yellowt/yellow3.jpg"
+    ],
+    "staticHtmlPage": "sproduct9.html",
+    "description": "Essential daily casual basic t-shirt in rich maroon tone, tailored for everyday comfort.",
+    "specifications": {
+      "materialComposition": "Cotton Blend",
+      "pattern": "Solid",
+      "fitType": "Regular Fit",
+      "sleeveType": "Half Sleeve",
+      "collarStyle": "Round Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 299,
+        "rating": 4.1,
+        "feedback": ["1. Great everyday basic", "2. Color is bright and nice", "3. Fits comfortably"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 349,
+        "rating": 4.0,
+        "feedback": ["1. Good for gym or lounge", "2. Breathable", "3. Soft finish"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 279,
+        "rating": 3.7,
+        "feedback": ["1. Pocket friendly", "2. Decent quality", "3. Fast shipping"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "men-10",
+    "title": "Men Printed Hooded Neck Cotton Blend Black Sweatshirt",
+    "brand": "adidas",
+    "category": "men",
+    "defaultPrice": 599,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.5,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "men/hoodie/hoodie1.webp",
+    "thumbnails": [
+      "men/hoodie/hoodie1.webp",
+      "men/hoodie/hoodie2.webp",
+      "men/hoodie/hoodie3.webp"
+    ],
+    "staticHtmlPage": "sproduct10.html",
+    "description": "Fleece lined urban sweatshirt featuring anime artwork print and cozy drawstring hood.",
+    "specifications": {
+      "materialComposition": "Cotton Fleece Blend",
+      "pattern": "Anime Graphic",
+      "fitType": "Regular Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Hooded",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 599,
+        "rating": 4.5,
+        "feedback": ["1. Graphic print is crisp", "2. Super cozy inside", "3. Recommended buy"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 649,
+        "rating": 4.3,
+        "feedback": ["1. Warm and stylish", "2. Good quality hoodie", "3. True to size"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 549,
+        "rating": 4.0,
+        "feedback": ["1. Nice design", "2. Good material", "3. Value for money"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-1",
+    "title": "Women Printed Straight Rayon Blue Kurta",
+    "brand": "Nike",
+    "category": "women",
+    "defaultPrice": 449,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.3,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "women/bluekurti/blue1.jpg",
+    "thumbnails": [
+      "women/bluekurti/blue1.jpg",
+      "women/bluekurti/blue2.jpg",
+      "women/bluekurti/blue3.jpg"
+    ],
+    "staticHtmlPage": "women1.html",
+    "description": "Elegant ethnic printed straight kurti crafted in smooth rayon fabric with side slits and three-quarter sleeves.",
+    "specifications": {
+      "materialComposition": "100% Rayon",
+      "pattern": "Geometric Floral",
+      "fitType": "Straight Fit",
+      "sleeveType": "3/4th Sleeve",
+      "collarStyle": "Round Neck with Notch",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 449,
+        "rating": 4.3,
+        "feedback": ["1. Lovely soft rayon", "2. Color is exactly as shown", "3. Very comfortable for office"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 499,
+        "rating": 4.2,
+        "feedback": ["1. Beautiful pattern", "2. Perfect length", "3. Quality is nice"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 399,
+        "rating": 3.8,
+        "feedback": ["1. Affordable and stylish", "2. Good daily wear", "3. Nice finish"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-2",
+    "title": "Baby Flannel Jumpsuit Panda Style Cosplay Clothe",
+    "brand": "adidas",
+    "category": "women",
+    "defaultPrice": 699,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.6,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "women/brown/brown1.jpg",
+    "thumbnails": [
+      "women/brown/brown1.jpg",
+      "women/brown/brown2.jpg",
+      "women/brown/brown3.jpg"
+    ],
+    "staticHtmlPage": "women2.html",
+    "description": "Ultra-soft flannel cozy jumpsuit costume with hooded panda ears and zipper enclosure.",
+    "specifications": {
+      "materialComposition": "Flannel Fleece",
+      "pattern": "Panda Animal",
+      "fitType": "Comfort Jumpsuit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Character Hood",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 699,
+        "rating": 4.6,
+        "feedback": ["1. Super cute and warm", "2. Kids love this", "3. Fluffy material"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 749,
+        "rating": 4.4,
+        "feedback": ["1. High quality fleece", "2. Smooth zipper", "3. Exactly like pictures"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 629,
+        "rating": 4.1,
+        "feedback": ["1. Great gift item", "2. Soft cloth", "3. Good purchase"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-3",
+    "title": "Women Printed Georgette Anarkali Gown",
+    "brand": "Zara",
+    "category": "women",
+    "defaultPrice": 899,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.4,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "women/greendress/green1.jpg",
+    "thumbnails": [
+      "women/greendress/green1.jpg",
+      "women/greendress/green2.jpg",
+      "women/greendress/green3.jpg"
+    ],
+    "staticHtmlPage": "women3.html",
+    "description": "Graceful flared green floral georgette Anarkali dress with inner lining and flared hemline.",
+    "specifications": {
+      "materialComposition": "Georgette with Crepe Lining",
+      "pattern": "Floral Print",
+      "fitType": "Flared Anarkali",
+      "sleeveType": "3/4th Sleeve",
+      "collarStyle": "V-Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 899,
+        "rating": 4.4,
+        "feedback": ["1. High flare and elegant flow", "2. Good stitching and lining", "3. Received compliments"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 949,
+        "rating": 4.3,
+        "feedback": ["1. Color is rich emerald green", "2. Fits like a glove", "3. Nice fabric"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 799,
+        "rating": 3.9,
+        "feedback": ["1. Good value for money", "2. Very nice look", "3. Decent georgette"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-4",
+    "title": "Women Floral Print Pure Cotton Straight Kurta",
+    "brand": "Biba",
+    "category": "women",
+    "defaultPrice": 599,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.2,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "women/jacketkurti/jacket1.jpg",
+    "thumbnails": [
+      "women/jacketkurti/jacket1.jpg",
+      "women/jacketkurti/jacket2.jpg",
+      "women/jacketkurti/jacket3.jpg"
+    ],
+    "staticHtmlPage": "women4.html",
+    "description": "Traditional cotton jacket-style printed kurta with handcrafted border detailing.",
+    "specifications": {
+      "materialComposition": "100% Pure Cotton",
+      "pattern": "Floral Ethnic",
+      "fitType": "Straight Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Mandarin Collar",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 599,
+        "rating": 4.2,
+        "feedback": ["1. Pure breathable cotton", "2. Jacket overlay looks stylish", "3. Nice summer wear"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 649,
+        "rating": 4.1,
+        "feedback": ["1. Good fit and finish", "2. Colors stay after wash", "3. Comfortable"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 529,
+        "rating": 3.8,
+        "feedback": ["1. Decent quality", "2. Affordable price", "3. Nice kurta"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-5",
+    "title": "Women Solid Regular Fit Red Kurti",
+    "brand": "Levi's",
+    "category": "women",
+    "defaultPrice": 499,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.1,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "women/redkurti/red1.jpg",
+    "thumbnails": [
+      "women/redkurti/red1.jpg",
+      "women/redkurti/red2.jpg",
+      "women/redkurti/red3.jpg"
+    ],
+    "staticHtmlPage": "women5.html",
+    "description": "Bright crimson red daily wear kurti with subtle button placket and side pocket.",
+    "specifications": {
+      "materialComposition": "Cotton Silk Blend",
+      "pattern": "Solid Crimson",
+      "fitType": "Regular Fit",
+      "sleeveType": "3/4th Sleeve",
+      "collarStyle": "Boat Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 499,
+        "rating": 4.1,
+        "feedback": ["1. Vibrant red color", "2. Soft texture", "3. Fits well"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 549,
+        "rating": 4.0,
+        "feedback": ["1. Neat stitching", "2. Good for small gatherings", "3. Worth it"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 449,
+        "rating": 3.7,
+        "feedback": ["1. Good quality as per money", "2. Nice dress", "3. Fine fabric"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-6",
+    "title": "Women Embroidered Cotton Rayon Kurta Pant Set",
+    "brand": "W",
+    "category": "women",
+    "defaultPrice": 799,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.5,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "women/stylishkurti/stylish1.jpg",
+    "thumbnails": [
+      "women/stylishkurti/stylish1.jpg",
+      "women/stylishkurti/stylish2.jpg",
+      "women/stylishkurti/stylish3.jpg"
+    ],
+    "staticHtmlPage": "women6.html",
+    "description": "Contemporary two-piece set including an embroidered front yoke kurta and matching ankle pants.",
+    "specifications": {
+      "materialComposition": "Rayon Cotton Slub",
+      "pattern": "Yoke Embroidery",
+      "fitType": "Regular Straight",
+      "sleeveType": "3/4th Sleeve",
+      "collarStyle": "Round Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 799,
+        "rating": 4.5,
+        "feedback": ["1. Beautiful yoke embroidery", "2. Pant fit is very comfortable", "3. High quality fabric"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 849,
+        "rating": 4.3,
+        "feedback": ["1. Premium looking ethnic set", "2. Good stitching", "3. True to size"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 729,
+        "rating": 4.0,
+        "feedback": ["1. Value for money set", "2. Good fabric", "3. Recommended"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-7",
+    "title": "Women Traditional Bandhani Stylish Festive Kurta",
+    "brand": "FabIndia",
+    "category": "women",
+    "defaultPrice": 999,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.5,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "women/stylishyellow/stylish1.jpg",
+    "thumbnails": [
+      "women/stylishyellow/stylish1.jpg",
+      "women/stylishyellow/stylish2.jpg",
+      "women/stylishyellow/stylish3.jpg"
+    ],
+    "staticHtmlPage": "women7.html",
+    "description": "Authentic Rajasthani bandhani tie-dye festive kurta in auspicious golden yellow hue.",
+    "specifications": {
+      "materialComposition": "Art Silk / Cotton",
+      "pattern": "Bandhani Tie & Dye",
+      "fitType": "A-Line Fit",
+      "sleeveType": "Full Sleeve",
+      "collarStyle": "Sweetheart Neck",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 999,
+        "rating": 4.5,
+        "feedback": ["1. Bright traditional yellow", "2. Silk blend finish looks grand", "3. Perfect for haldi ceremony"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1049,
+        "rating": 4.4,
+        "feedback": ["1. Very rich look", "2. Nice dupatta pairing", "3. Great quality"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 899,
+        "rating": 4.1,
+        "feedback": ["1. Excellent product", "2. Looks very costly", "3. Must buy"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "women-8",
+    "title": "Women Mustard Yellow A-Line Rayon Kurti",
+    "brand": "H&M",
+    "category": "women",
+    "defaultPrice": 699,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.2,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "women/yellowkurti/yellow1.jpg",
+    "thumbnails": [
+      "women/yellowkurti/yellow1.jpg",
+      "women/yellowkurti/yellow2.jpg",
+      "women/yellowkurti/yellow3.jpg"
+    ],
+    "staticHtmlPage": "women8.html",
+    "description": "Chic flared A-line kurti with button detailing and roll-up sleeves for casual college wear.",
+    "specifications": {
+      "materialComposition": "100% Rayon",
+      "pattern": "Solid A-Line",
+      "fitType": "A-Line Flared",
+      "sleeveType": "Roll-up Half Sleeve",
+      "collarStyle": "Shirt Collar",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 699,
+        "rating": 4.2,
+        "feedback": ["1. Very pleasant mustard tone", "2. Breathable and soft", "3. Stylish fit"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 749,
+        "rating": 4.1,
+        "feedback": ["1. Smart look for college", "2. Good quality fabric", "3. Fits well"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 649,
+        "rating": 3.8,
+        "feedback": ["1. Nice design", "2. Good everyday dress", "3. Worth price"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-1",
+    "title": "Puma Smash v2 Buck Unisex Sneakers",
+    "brand": "Puma",
+    "category": "shoes",
+    "defaultPrice": 1499,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.5,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "shoes/puma/puma1.jpg",
+    "thumbnails": [
+      "shoes/puma/puma1.jpg",
+      "shoes/puma/puma2.jpg",
+      "shoes/puma/puma3.jpg"
+    ],
+    "staticHtmlPage": "shoes1.html",
+    "description": "Iconic tennis-inspired low-profile Puma sneakers engineered with synthetic suede upper and durable rubber outsole.",
+    "specifications": {
+      "materialComposition": "Synthetic Suede & Rubber",
+      "pattern": "Solid with Formstrip",
+      "fitType": "Regular Fit",
+      "sleeveType": "Low Top",
+      "collarStyle": "Padded Collar",
+      "countryOfOrigin": "Vietnam"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1499,
+        "rating": 4.5,
+        "feedback": ["1. Super comfortable insole", "2. Clean classic sneaker design", "3. Authentic Puma sneakers"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1599,
+        "rating": 4.4,
+        "feedback": ["1. Grippy rubber sole", "2. Looks great with denim", "3. Premium feel"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 1399,
+        "rating": 4.1,
+        "feedback": ["1. Great discount price", "2. Good quality", "3. Value sneaker"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-2",
+    "title": "Nike Revolution 6 Running Shoes for Men",
+    "brand": "Nike",
+    "category": "shoes",
+    "defaultPrice": 2499,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.6,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "shoes/adidas/adidas1.jpg",
+    "thumbnails": [
+      "shoes/adidas/adidas1.jpg",
+      "shoes/adidas/adidas2.jpg",
+      "shoes/adidas/adidas3.jpg"
+    ],
+    "staticHtmlPage": "shoes2.html",
+    "description": "Lightweight breathable mesh athletic running shoes equipped with responsive foam midsole cushioning.",
+    "specifications": {
+      "materialComposition": "Engineered Mesh & EVA Foam",
+      "pattern": "Athletic Running",
+      "fitType": "Snug Running Fit",
+      "sleeveType": "Low Top",
+      "collarStyle": "Plush Heel Collar",
+      "countryOfOrigin": "Indonesia"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 2499,
+        "rating": 4.6,
+        "feedback": ["1. Featherlight cushioning for running", "2. Great arch support", "3. Authentic Nike"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 2699,
+        "rating": 4.5,
+        "feedback": ["1. Breathable upper mesh", "2. Perfect for marathon practice", "3. Highly durable"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 2399,
+        "rating": 4.2,
+        "feedback": ["1. Very good shoes", "2. Comfortable walking experience", "3. Nice build"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-3",
+    "title": "Sparx Men Running Walking Sport Shoes",
+    "brand": "Sparx",
+    "category": "shoes",
+    "defaultPrice": 799,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.3,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "shoes/casualwhite/casual1.jpg",
+    "thumbnails": [
+      "shoes/casualwhite/casual1.jpg",
+      "shoes/casualwhite/casual2.jpg",
+      "shoes/casualwhite/casual3.jpg"
+    ],
+    "staticHtmlPage": "shoes3.html",
+    "description": "Durable all-terrain casual walking and gym training footwear with anti-skid TPR sole.",
+    "specifications": {
+      "materialComposition": "Mesh & TPR Outsole",
+      "pattern": "Sporty Two-Tone",
+      "fitType": "Standard Fit",
+      "sleeveType": "Low Top",
+      "collarStyle": "Cushioned",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 799,
+        "rating": 4.3,
+        "feedback": ["1. Rough and tough build", "2. Very comfortable for daily walking", "3. Long lasting"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 849,
+        "rating": 4.2,
+        "feedback": ["1. Value champion", "2. Good grip in gym", "3. Reliable brand"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 749,
+        "rating": 4.0,
+        "feedback": ["1. Good product as per money", "2. Comfortable", "3. Nice sneakers"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-4",
+    "title": "Asian Men Wonder-13 Mesh Sports Shoes",
+    "brand": "Asian",
+    "category": "shoes",
+    "defaultPrice": 649,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.2,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "shoes/black/black1.jpg",
+    "thumbnails": [
+      "shoes/black/black1.jpg",
+      "shoes/black/black2.jpg",
+      "shoes/black/black3.jpg"
+    ],
+    "staticHtmlPage": "shoes4.html",
+    "description": "Flexible and lightweight athletic training sneakers with shock-absorbing memory foam footbed.",
+    "specifications": {
+      "materialComposition": "Knitted Mesh Upper & Phylon Sole",
+      "pattern": "Solid Black Sport",
+      "fitType": "Regular Fit",
+      "sleeveType": "Low Top",
+      "collarStyle": "Sock Fit",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 649,
+        "rating": 4.2,
+        "feedback": ["1. Extremely lightweight", "2. Good memory foam comfort", "3. Budget friendly"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 699,
+        "rating": 4.1,
+        "feedback": ["1. Nice design", "2. Easy to clean", "3. Value for money"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 599,
+        "rating": 3.9,
+        "feedback": ["1. Affordable running shoes", "2. Soft sole", "3. Good for morning walk"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-5",
+    "title": "Campus Men Rodeo Running Shoes",
+    "brand": "Campus",
+    "category": "shoes",
+    "defaultPrice": 899,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.4,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "shoes/boots/boot1.jpg",
+    "thumbnails": [
+      "shoes/boots/boot1.jpg",
+      "shoes/boots/boot2.jpg",
+      "shoes/boots/boot3.jpg"
+    ],
+    "staticHtmlPage": "shoes5.html",
+    "description": "High performance running shoes featuring breathable knit upper and springy Air-Capsule sole technology.",
+    "specifications": {
+      "materialComposition": "Knitted Textile & Air Capsule TPU",
+      "pattern": "High Top Combat / Sport",
+      "fitType": "Snug Fit",
+      "sleeveType": "Mid Top",
+      "collarStyle": "Ankle Support Collar",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 899,
+        "rating": 4.4,
+        "feedback": ["1. Air capsule provides great bounce", "2. Stylish sporty silhouette", "3. Very durable"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 949,
+        "rating": 4.3,
+        "feedback": ["1. Campus quality is great", "2. Fits perfectly", "3. Good grip"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 849,
+        "rating": 4.0,
+        "feedback": ["1. Best deal price", "2. Comfortable fit", "3. Nice look"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-6",
+    "title": "Red Tape Casual Sneaker Shoes for Men",
+    "brand": "Red Tape",
+    "category": "shoes",
+    "defaultPrice": 1199,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.5,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "shoes/jordan/jordan1.jpg",
+    "thumbnails": [
+      "shoes/jordan/jordan1.jpg",
+      "shoes/jordan/jordan2.jpg",
+      "shoes/jordan/jordan3.jpg"
+    ],
+    "staticHtmlPage": "shoes6.html",
+    "description": "Trendy retro lifestyle sneakers with premium synthetic leather upper and TPR traction outsole.",
+    "specifications": {
+      "materialComposition": "PU Leather & TPR Sole",
+      "pattern": "Colorblock Streetwear",
+      "fitType": "Regular Fit",
+      "sleeveType": "Low Top",
+      "collarStyle": "Padded",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1199,
+        "rating": 4.5,
+        "feedback": ["1. Premium sneaker aesthetics", "2. Easy to wipe clean", "3. Cushioned insole"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1299,
+        "rating": 4.4,
+        "feedback": ["1. High street fashion look", "2. Solid build", "3. Loved the colors"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 1099,
+        "rating": 4.1,
+        "feedback": ["1. Good branded shoes", "2. Looks expensive", "3. Recommended"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-7",
+    "title": "Bata Formal Oxford Leather Shoes for Men",
+    "brand": "Bata",
+    "category": "shoes",
+    "defaultPrice": 1299,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.3,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "shoes/lofer/lofer1.jpg",
+    "thumbnails": [
+      "shoes/lofer/lofer1.jpg",
+      "shoes/lofer/lofer2.jpg",
+      "shoes/lofer/lofer3.jpg"
+    ],
+    "staticHtmlPage": "shoes7.html",
+    "description": "Refined classic dress formal oxford shoes made with genuine polished leather and non-slip sole.",
+    "specifications": {
+      "materialComposition": "Genuine Polished Leather",
+      "pattern": "Solid Dress Formal",
+      "fitType": "Formal Fit",
+      "sleeveType": "Low Top Loafer",
+      "collarStyle": "Smooth Edge",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1299,
+        "rating": 4.3,
+        "feedback": ["1. Perfect for office and meetings", "2. Shiny formal finish", "3. Classic Bata durability"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1349,
+        "rating": 4.2,
+        "feedback": ["1. Comfortable sole for all day wear", "2. Elegant silhouette", "3. Good stitching"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 1199,
+        "rating": 3.9,
+        "feedback": ["1. Nice formal shoes", "2. Value for money", "3. Satisfied with quality"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "shoes-8",
+    "title": "Woodland Leather Casual Trekking Shoes",
+    "brand": "Woodland",
+    "category": "shoes",
+    "defaultPrice": 2799,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.7,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "shoes/sneaker/sneaker1.jpg",
+    "thumbnails": [
+      "shoes/sneaker/sneaker1.jpg",
+      "shoes/sneaker/sneaker2.jpg",
+      "shoes/sneaker/sneaker3.jpg"
+    ],
+    "staticHtmlPage": "shoes8.html",
+    "description": "Heavy-duty outdoor nubuck leather adventure boots with deep-lugged rubber sole for extreme traction.",
+    "specifications": {
+      "materialComposition": "Nubuck Oiled Leather",
+      "pattern": "Rugged Outdoor",
+      "fitType": "Broad Fit",
+      "sleeveType": "Ankle Boot",
+      "collarStyle": "Padded Leather",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 2799,
+        "rating": 4.7,
+        "feedback": ["1. Indestructible build quality", "2. Outstanding grip on rocky trails", "3. True Woodland standard"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 2999,
+        "rating": 4.6,
+        "feedback": ["1. Keeps feet protected in rough terrain", "2. Genuine thick leather", "3. Worth every rupee"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 2699,
+        "rating": 4.3,
+        "feedback": ["1. Excellent trekking footwear", "2. Solid heavy boots", "3. Very satisfied"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-1",
+    "title": "COOL MEAN Dry-Fit Camouflage Army Print Men Jeans",
+    "brand": "Nike",
+    "category": "jeans",
+    "defaultPrice": 599,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.2,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "jeans/army/army1.jpg",
+    "thumbnails": [
+      "jeans/army/army1.jpg",
+      "jeans/army/army2.jpg",
+      "jeans/army/army3.jpg"
+    ],
+    "staticHtmlPage": "jeans1.html",
+    "description": "Military style camouflage cargo stretch denim jeans equipped with multiple utility pockets.",
+    "specifications": {
+      "materialComposition": "98% Cotton 2% Elastane",
+      "pattern": "Camouflage Army Print",
+      "fitType": "Slim Tapered",
+      "sleeveType": "Full Length",
+      "collarStyle": "Mid Rise Waist",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 599,
+        "rating": 4.2,
+        "feedback": ["1. Stretchable, comfortable", "2. The product is too good. Fit is very comfortable. Price is fine.", "3. Not 100% cotton as per description"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 699,
+        "rating": 4.1,
+        "feedback": ["1. It is good looking and comfortable", "2. Pocket material is very strong", "3. Fit is as expected"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 500,
+        "rating": 3.7,
+        "feedback": ["1. Very good must buy", "2. Stretchable denim", "3. Good quality for price"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-2",
+    "title": "Flying Machine Men Slim Fit Stretchable Denim Jeans",
+    "brand": "Flying Machine",
+    "category": "jeans",
+    "defaultPrice": 999,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.4,
+    "reviewCount": 3,
+    "featured": true,
+    "mainImage": "jeans/bellbottom/bell1.jpg",
+    "thumbnails": [
+      "jeans/bellbottom/bell1.jpg",
+      "jeans/bellbottom/bell2.jpg",
+      "jeans/bellbottom/bell3.jpg"
+    ],
+    "staticHtmlPage": "jeans2.html",
+    "description": "Retro flared bell-bottom washed denim jeans with vintage whiskering and contrast stitching.",
+    "specifications": {
+      "materialComposition": "99% Cotton 1% Spandex",
+      "pattern": "Washed Denim",
+      "fitType": "Bootcut / Flared",
+      "sleeveType": "Full Length",
+      "collarStyle": "High Rise Waist",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 999,
+        "rating": 4.4,
+        "feedback": ["1. Great retro bootcut flare", "2. Excellent denim stretch", "3. Color looks vintage"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1099,
+        "rating": 4.3,
+        "feedback": ["1. Fits nicely around waist", "2. Premium branded denim", "3. Comfortable all day"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 899,
+        "rating": 4.0,
+        "feedback": ["1. Value purchase", "2. Good quality cloth", "3. Nice look"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-3",
+    "title": "Spykar Super Skinny Fit Washed Casual Jeans",
+    "brand": "Spykar",
+    "category": "jeans",
+    "defaultPrice": 1299,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.5,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "jeans/casualjeans/casual1.jpg",
+    "thumbnails": [
+      "jeans/casualjeans/casual1.jpg",
+      "jeans/casualjeans/casual2.jpg",
+      "jeans/casualjeans/casual3.jpg"
+    ],
+    "staticHtmlPage": "jeans3.html",
+    "description": "Modern super skinny faded indigo denim featuring distressed abrasions and five-pocket configuration.",
+    "specifications": {
+      "materialComposition": "98% Cotton 2% Lycra",
+      "pattern": "Whiskered Light Wash",
+      "fitType": "Super Skinny Fit",
+      "sleeveType": "Full Length",
+      "collarStyle": "Low Rise Waist",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1299,
+        "rating": 4.5,
+        "feedback": ["1. Perfect hugging skinny fit", "2. Soft Lycra stretch", "3. Looks super trendy"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1399,
+        "rating": 4.4,
+        "feedback": ["1. Premium Spykar finish", "2. Stitching is solid", "3. Loved the shade"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 1199,
+        "rating": 4.1,
+        "feedback": ["1. Good jeans", "2. Nice fit", "3. Great price"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-4",
+    "title": "Pepe Jeans Men Regular Fit Dark Blue Denim",
+    "brand": "Pepe Jeans",
+    "category": "jeans",
+    "defaultPrice": 1149,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.4,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "jeans/darkblue/dark1.jpg",
+    "thumbnails": [
+      "jeans/darkblue/dark1.jpg",
+      "jeans/darkblue/dark2.jpg",
+      "jeans/darkblue/dark3.jpg"
+    ],
+    "staticHtmlPage": "jeans4.html",
+    "description": "Deep dark indigo clean denim pants without heavy distress, tailored for smart office or party wear.",
+    "specifications": {
+      "materialComposition": "100% Ring Spun Cotton",
+      "pattern": "Solid Clean Dark Indigo",
+      "fitType": "Regular Straight Fit",
+      "sleeveType": "Full Length",
+      "collarStyle": "Mid Rise",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1149,
+        "rating": 4.4,
+        "feedback": ["1. Deep navy color doesn't bleed", "2. Classic straight cut", "3. Very durable"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1249,
+        "rating": 4.3,
+        "feedback": ["1. Elegant dark jeans", "2. Pepe Jeans authenticity", "3. Fits true to size"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 1049,
+        "rating": 4.0,
+        "feedback": ["1. Good value product", "2. Nice fabric", "3. Recommended"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-5",
+    "title": "Levi's 511 Slim Fit Mid Rise Clean Denim",
+    "brand": "Levi's",
+    "category": "jeans",
+    "defaultPrice": 1599,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.7,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "jeans/pant/pant1.jpg",
+    "thumbnails": [
+      "jeans/pant/pant1.jpg",
+      "jeans/pant/pant2.jpg",
+      "jeans/pant/pant3.jpg"
+    ],
+    "staticHtmlPage": "jeans5.html",
+    "description": "Timeless iconic Levi's 511 slim cut jeans engineered with +Flex technology for optimal movement.",
+    "specifications": {
+      "materialComposition": "94% Cotton 5% Polyester 1% Elastane",
+      "pattern": "Solid Indigo",
+      "fitType": "Slim Fit",
+      "sleeveType": "Full Length",
+      "collarStyle": "Sits Below Waist",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1599,
+        "rating": 4.7,
+        "feedback": ["1. The gold standard for slim fit jeans", "2. Superb durability", "3. Perfect Levi's red tab"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1699,
+        "rating": 4.6,
+        "feedback": ["1. Authentic quality", "2. Flex stretch is very comfortable", "3. Fits perfectly"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 1499,
+        "rating": 4.3,
+        "feedback": ["1. Best deal for Levi's", "2. Excellent quality", "3. Must have jeans"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-6",
+    "title": "Wrangler Men Relaxed Fit Straight Leg Distressed Jeans",
+    "brand": "Wrangler",
+    "category": "jeans",
+    "defaultPrice": 1099,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.4,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "jeans/rough/rough1.jpg",
+    "thumbnails": [
+      "jeans/rough/rough1.jpg",
+      "jeans/rough/rough2.jpg",
+      "jeans/rough/rough3.jpg"
+    ],
+    "staticHtmlPage": "jeans6.html",
+    "description": "Heavy-duty rugged denim with knee distress abrasions, authentic 'W' pocket embroidery and copper rivets.",
+    "specifications": {
+      "materialComposition": "100% Heavyweight Cotton",
+      "pattern": "Rugged Distressed",
+      "fitType": "Relaxed Straight",
+      "sleeveType": "Full Length",
+      "collarStyle": "Mid Rise",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1099,
+        "rating": 4.4,
+        "feedback": ["1. Rough and tough denim", "2. Distressed look is stylish", "3. Heavy cotton feel"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1199,
+        "rating": 4.3,
+        "feedback": ["1. Genuine Wrangler pants", "2. Very comfortable for riding", "3. Long lasting"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 999,
+        "rating": 4.0,
+        "feedback": ["1. Good rugged jeans", "2. Value for money", "3. Decent fit"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-7",
+    "title": "Roadster Men Skinny Fit Mid-Rise Stretch Jeans",
+    "brand": "Roadster",
+    "category": "jeans",
+    "defaultPrice": 799,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.3,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "jeans/stretchjeans/stretch1.jpg",
+    "thumbnails": [
+      "jeans/stretchjeans/stretch1.jpg",
+      "jeans/stretchjeans/stretch2.jpg",
+      "jeans/stretchjeans/stretch3.jpg"
+    ],
+    "staticHtmlPage": "jeans7.html",
+    "description": "Urban stretch denim with light wash highlights, engineered for everyday mobility and casual comfort.",
+    "specifications": {
+      "materialComposition": "98% Cotton 2% Spandex",
+      "pattern": "Light Fade Stretch",
+      "fitType": "Skinny Fit",
+      "sleeveType": "Full Length",
+      "collarStyle": "Mid Rise",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 799,
+        "rating": 4.3,
+        "feedback": ["1. Stretch is really good", "2. Modern clean wash", "3. Fits comfortably"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 899,
+        "rating": 4.2,
+        "feedback": ["1. Best budget skinny jeans", "2. Looks smart with t-shirts", "3. Quality is good"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 729,
+        "rating": 3.9,
+        "feedback": ["1. Nice product", "2. Fits well", "3. Soft cloth"],
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "id": "jeans-8",
+    "title": "Mufti Light Blue Distressed Stretch Denim",
+    "brand": "Mufti",
+    "category": "jeans",
+    "defaultPrice": 1399,
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "rating": 4.6,
+    "reviewCount": 3,
+    "featured": false,
+    "mainImage": "jeans/vintage/vintage1.jpg",
+    "thumbnails": [
+      "jeans/vintage/vintage1.jpg",
+      "jeans/vintage/vintage2.jpg",
+      "jeans/vintage/vintage3.jpg"
+    ],
+    "staticHtmlPage": "jeans8.html",
+    "description": "Fashion-forward light blue ice wash denim with vintage enzyme wash and localized distress marks.",
+    "specifications": {
+      "materialComposition": "98% Cotton 2% Elastane",
+      "pattern": "Ice Wash Distressed",
+      "fitType": "Slim Tapered Fit",
+      "sleeveType": "Full Length",
+      "collarStyle": "Mid Rise",
+      "countryOfOrigin": "India"
+    },
+    "initialMarketplaceOffers": [
+      {
+        "provider": "amazon",
+        "providerName": "Amazon",
+        "price": 1399,
+        "rating": 4.6,
+        "feedback": ["1. Ice blue shade is striking", "2. High quality distress styling", "3. Premium feel"],
+        "url": "#"
+      },
+      {
+        "provider": "flipkart",
+        "providerName": "Flipkart",
+        "price": 1499,
+        "rating": 4.5,
+        "feedback": ["1. Mufti jeans are always top tier", "2. Perfect party wear denim", "3. Very comfortable"],
+        "url": "#"
+      },
+      {
+        "provider": "meesho",
+        "providerName": "Meesho",
+        "price": 1299,
+        "rating": 4.2,
+        "feedback": ["1. Great jeans", "2. Quality is superior", "3. Happy with purchase"],
+        "url": "#"
+      }
+    ]
+  }
+]
