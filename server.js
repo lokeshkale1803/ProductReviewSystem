@@ -10,6 +10,8 @@ const cors = require('cors');
 const { PORT, API_PREFIX } = require('./backend/config/constants');
 const healthRoutes = require('./backend/routes/healthRoutes');
 const productRoutes = require('./backend/routes/productRoutes');
+const comparisonRoutes = require('./backend/routes/comparisonRoutes');
+const recommendationRoutes = require('./backend/routes/recommendationRoutes');
 const { notFoundHandler, globalErrorHandler } = require('./backend/middleware/errorHandler');
 
 const app = express();
@@ -44,6 +46,8 @@ app.use(express.static(path.join(__dirname, '.')));
 // ==========================================
 app.use(API_PREFIX, healthRoutes);
 app.use(API_PREFIX, productRoutes);
+app.use(API_PREFIX, comparisonRoutes);
+app.use(API_PREFIX, recommendationRoutes);
 
 // ==========================================
 // 4. Error Handling

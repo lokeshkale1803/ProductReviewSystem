@@ -12,7 +12,6 @@
    */
   async function checkApiAvailable() {
     try {
-      // If opened via file:// protocol, API is definitely not available
       if (window.location.protocol === 'file:') return false;
 
       const controller = new AbortController();
@@ -64,6 +63,32 @@
   }
 
   /**
+   * Compare multiple products
+   * @param {string[]|string} ids
+   */
+  async function compareProducts(ids) {
+    const idParam = Array.isArray(ids) ? ids.join(',') : ids;
+    const res = await fetch(`${API_BASE}/compare?ids=${encodeURIComponent(idParam)}`);
+    if (!res.ok) throw new Error(`Failed to compare products: ${res.statusText}`);
+    return await res.json();
+  }
+
+  /**
+   * Fetch product recommendations
+   * @param {string} productId
+   * @param {number} limit
+   */
+  async function getRecommendations(productId = '', limit = 4) {
+    const url = new URL(`${window.location.origin || ''}${API_BASE}/recommendations`, window.location.href);
+    if (productId) url.searchParams.append('productId', productId);
+    if (limit) url.searchParams.append('limit', limit);
+
+    const res = await fetch(url.toString());
+    if (!res.ok) throw new Error('Failed to fetch recommendations');
+    return await res.json();
+  }
+
+  /**
    * Fetch categories list
    */
   async function getCategories() {
@@ -77,6 +102,8 @@
     getProducts,
     getProductById,
     getProductOffers,
+    compareProducts,
+    getRecommendations,
     getCategories
   };
 })(typeof window !== 'undefined' ? window : this);

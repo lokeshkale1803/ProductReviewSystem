@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <meta name="Description" content="Enter your description here" />
+    <meta name="Description" content="PRS Product Comparison Prototype" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <style>
@@ -15,15 +15,20 @@
             object-fit: contain;
         }
     </style>
-    <title>Title</title>
+    <title>Product Review & Comparison | PRS</title>
 </head>
 
 <body>
+    <div class="container mt-4 mb-3 text-center">
+        <a href="compare.html" class="btn btn-success btn-lg shadow-sm">
+            <i class="fas fa-balance-scale me-2"></i> Launch Full PRS Comparison & Recommendation Tool (compare.html)
+        </a>
+    </div>
 
-    <h1 class="display-5 my-5 text-center">Product Review</h1>
+    <h1 class="display-5 my-4 text-center">Product Review Comparison</h1>
     <div class="container">
         <div class="col-md-9 mx-auto">
-            <table class="table">
+            <table class="table table-bordered">
                 <tr class="bg-light">
                     <th>Select Product</th>
                     <th width="300px">
@@ -64,16 +69,58 @@
                     <td id="brand2">N/A</td>
                 </tr>
             </table>
-
         </div>
     </div>
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+    <script src="slide.js"></script>
+    <script>
+        // Backward-compatible comparison script for slide.html
+        var prods = typeof product !== 'undefined' ? product : [];
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js "></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js "></script>
+        function initSlideSelects() {
+            var s1 = document.getElementById('select1');
+            var s2 = document.getElementById('select2');
+            if (!s1 || !s2 || prods.length <= 1) return;
+
+            s1.innerHTML = '<option value="0">-- Select Anyone --</option>';
+            s2.innerHTML = '<option value="0">-- Select Anyone --</option>';
+
+            for (var i = 1; i < prods.length; i++) {
+                var opt1 = document.createElement('option');
+                opt1.value = prods[i].id;
+                opt1.text = prods[i].title;
+                s1.appendChild(opt1);
+
+                var opt2 = document.createElement('option');
+                opt2.value = prods[i].id;
+                opt2.text = prods[i].title;
+                s2.appendChild(opt2);
+            }
+        }
+
+        function item1(id) {
+            var item = prods.find(function(p) { return p.id == id; });
+            if (item) {
+                document.getElementById('img1').src = item.image;
+                document.getElementById('price1').innerText = 'Rs. ' + item.price;
+                document.getElementById('desc1').innerText = item.description;
+                document.getElementById('brand1').innerText = item.brand;
+            }
+        }
+
+        function item2(id) {
+            var item = prods.find(function(p) { return p.id == id; });
+            if (item) {
+                document.getElementById('img2').src = item.image;
+                document.getElementById('price2').innerText = 'Rs. ' + item.price;
+                document.getElementById('desc2').innerText = item.description;
+                document.getElementById('brand2').innerText = item.brand;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', initSlideSelects);
+    </script>
 </body>
-
 </html>
-
-<script src="src/data.js"></script>
-<script src="main.js"></script>
